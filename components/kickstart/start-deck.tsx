@@ -23,6 +23,10 @@ import { AI_NAME, type Ai, type Os } from "./os";
 import claudeCodeButton from "./shots/claude-code-button.png";
 import codexMenu from "./shots/codex-menu.png";
 
+/** Direct download of the 64-bit installer. Pinned to a version, so bump it now and then. */
+const GIT_FOR_WINDOWS =
+  "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/Git-2.56.1.2-64-bit.exe";
+
 /** A screenshot of the app, with what to click ringed in pink. */
 function Shot({ src, alt }: { src: StaticImageData; alt: string }) {
   return (
@@ -30,7 +34,7 @@ function Shot({ src, alt }: { src: StaticImageData; alt: string }) {
   );
 }
 
-/** Claude Desktop on Windows needs Git installed by hand first; Codex doesn't. */
+/** Claude Desktop on Windows needs Git installed by hand first (before Claude, so it's only opened once); Codex doesn't. */
 const totalSteps = (os: Os, ai: Ai) => (ai === "claude" && os === "windows" ? 5 : 4);
 
 function StepSlide({
@@ -321,11 +325,35 @@ const SLIDES: Slide[] = [
       ),
   },
   {
+    id: "git",
+    label: "Git",
+    only: "windows",
+    onlyAi: "claude",
+    render: () => (
+      <StepSlide
+        n={2}
+        total={totalSteps("windows", "claude")}
+        title="Windows only: install Git"
+        time="3 min"
+        actions={
+          <Go href={GIT_FOR_WINDOWS} address="git-scm.com/downloads/win">
+            Download Git
+          </Go>
+        }
+      >
+        <p>Claude needs one small helper called Git before it can work on your computer.</p>
+        <Callout icon="👉">
+          Run the installer and click <B>Next</B> on every screen. The default choices are fine.
+        </Callout>
+      </StepSlide>
+    ),
+  },
+  {
     id: "desktop",
     label: "Desktop app",
     render: ({ os, ai }) => (
       <StepSlide
-        n={2}
+        n={totalSteps(os, ai) - 2}
         total={totalSteps(os, ai)}
         title={ai === "claude" ? "Install Claude Desktop" : "Install the Codex app"}
         time="3 min"
@@ -365,33 +393,12 @@ const SLIDES: Slide[] = [
     ),
   },
   {
-    id: "git",
-    label: "Git",
-    only: "windows",
-    onlyAi: "claude",
-    render: () => (
-      <StepSlide
-        n={3}
-        total={5}
-        title="Windows only: install Git"
-        time="3 min"
-        actions={<Go href="https://git-scm.com/downloads/win">Download Git</Go>}
-      >
-        <p>Claude needs one small helper called Git before it can work on your computer.</p>
-        <Callout icon="👉">
-          Run the installer and click <B>Next</B> on every screen. The default choices are fine.
-        </Callout>
-      </StepSlide>
-    ),
-  },
-  {
     id: "code-tab",
     label: "Pick a folder",
     render: ({ os, ai }) =>
       ai === "claude" ? (
         <StepSlide n={totalSteps(os, ai) - 1} total={totalSteps(os, ai)} title="Open Claude's Code tab" time="2 min">
           <p>
-            {os === "windows" && <>Restart Claude Desktop so it notices Git. </>}
             Click the <B>&lt;/&gt;</B> button at the top of Claude&apos;s left-hand panel (ringed in pink below). That&apos;s
             the Code tab. When it asks for a folder, choose <B>Documents</B>.
           </p>

@@ -30,7 +30,7 @@ const gotchas = [
   ["iCloud / OneDrive", "Documents and Desktop are often cloud-synced, which wrecks node_modules. The playbook puts projects in ~/Projects instead."],
   ["Usage limits", "Setup is a long, tool-heavy session. On Pro, a student who already used Claude heavily that day could hit the limit mid-setup. Progress is saved, but it stalls them for hours. Time a full run on a fresh Pro account."],
   ["Hosting this site", "The pasted message points at this site's /kickstart/setup.md, so it must be deployed at a public https address. A localhost or plain-http address won't work on students' laptops."],
-  ["Claude Desktop on Windows needs Git", "That's why Git is a manual step on Windows before the Code tab will work."],
+  ["Claude Desktop on Windows needs Git", "That's why Git is a manual step on Windows, before installing Claude. Installed in that order, Claude finds Git the first time it opens."],
   ["Vercel GitHub app", "Vercel's sign-up no longer reliably offers its GitHub app, and without it the repo can't connect or auto-deploy. The playbook installs it as its own step."],
   ["Claude in Chrome", "Required. Any Chromium browser works (Chrome, Edge, Brave, Arc); Claude installs Chrome only if the student has none. The student adds the extension before any sign-ups. Claude then drives the sign-ups; the student clicks Authorize, Allow Access, Install and Accept & Install."],
   ["Other browsers popping up", "CLI logins can open the student's default browser (Edge, Brave…), possibly signed in to someone else. Students should close those. Claude approves everything in the browser with its extension."],

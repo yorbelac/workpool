@@ -68,9 +68,22 @@ export const B = ({ children }: { children: ReactNode }) => <b className="font-s
 
 export const G = ({ children }: { children: ReactNode }) => <span className="deck-gradient-text">{children}</span>;
 
-/** External link that also shows its address, since a projector audience can't click. */
-export function Go({ href, children, secondary }: { href: string; children: ReactNode; secondary?: boolean }) {
-  const shown = href.replace(/^https?:\/\//, "").replace(/\/$/, "");
+/**
+ * External link that also shows its address, since a projector audience can't click.
+ * Pass `address` when the real link is too long to type: a short page that leads to the same thing.
+ */
+export function Go({
+  href,
+  address = href,
+  children,
+  secondary,
+}: {
+  href: string;
+  address?: string;
+  children: ReactNode;
+  secondary?: boolean;
+}) {
+  const shown = address.replace(/^https?:\/\//, "").replace(/\/$/, "");
   return (
     <a
       href={href}
