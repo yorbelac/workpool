@@ -7,7 +7,7 @@ import { Dots } from "./Dots";
 const initialState: ContactState = { status: "idle" };
 
 const inputClass =
-  "w-full rounded-2xl bg-paper px-4 py-3.5 text-floor ring-1 ring-transparent transition placeholder:text-ink-muted/70 focus:outline-none focus:ring-2 focus:ring-accent aria-invalid:ring-accent-deep";
+  "w-full rounded-2xl bg-paper px-4 py-3.5 text-ink ring-1 ring-transparent transition placeholder:text-ink-muted/70 focus:outline-none focus:ring-2 focus:ring-accent aria-invalid:ring-accent-ink";
 
 function Field({
   label,
@@ -30,7 +30,7 @@ function Field({
       </label>
       {children}
       {error?.[0] && (
-        <p id={`${name}-error`} className="mt-2 text-sm text-accent-deep">
+        <p id={`${name}-error`} className="mt-2 text-sm text-accent-ink">
           {error[0]}
         </p>
       )}
@@ -111,7 +111,7 @@ export function ContactForm() {
           )}
         </button>
         {state.status === "error" && (
-          <p role="alert" className="text-sm text-accent-deep">
+          <p role="alert" className="text-sm text-accent-ink">
             {state.message}
           </p>
         )}

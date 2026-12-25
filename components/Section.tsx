@@ -6,7 +6,7 @@ export function Container({ className = "", children }: { className?: string; ch
 
 /** Section label with the two-dot marker. */
 const eyebrowTone = {
-  light: "text-accent-deep",
+  light: "text-accent-ink",
   dark: "text-accent-bright",
   accent: "text-white",
 } as const;

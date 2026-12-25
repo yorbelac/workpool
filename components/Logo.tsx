@@ -15,7 +15,7 @@ export function Logo({ on = "light", className = "" }: LogoProps) {
       role="img"
       aria-label="Workpool"
       className={`inline-flex items-baseline font-bold leading-none tracking-[-0.01em] ${
-        on === "dark" ? "text-peak" : "text-floor"
+        on === "dark" ? "text-peak" : "text-ink"
       } ${className}`}
     >
       <span aria-hidden>WORKP</span>

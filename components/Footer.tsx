@@ -14,7 +14,7 @@ async function CopyrightYear() {
 export function Footer() {
   const linkClass = "text-peak-muted transition-colors hover:text-peak";
   return (
-    <footer className="bg-floor text-peak">
+    <footer className="bg-floor text-peak dark:border-t dark:border-line-dark">
       <Container className="py-20 md:py-28">
         <div className="flex flex-col gap-16 md:flex-row md:items-start md:justify-between">
           <div>

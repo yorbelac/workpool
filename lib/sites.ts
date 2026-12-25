@@ -11,7 +11,7 @@ import fightplane from "@/public/sites/fightplane.jpg";
 import cosmicSundae from "@/public/sites/cosmic-sundae.jpg";
 import russellHenley from "@/public/sites/russell-henley.jpg";
 import skyops from "@/public/sites/skyops.jpg";
-import sewardsGuttering from "@/public/sites/sewards-guttering.jpg";
+import sewardsRoofing from "@/public/sites/sewards-roofing.jpg";
 import hickmanLawns from "@/public/sites/hickman-lawns.jpg";
 import calebRoy from "@/public/sites/caleb-roy.jpg";
 
@@ -93,9 +93,9 @@ export const sites: Site[] = [
     domain: "russellhenleycomedy.com",
     kind: "Stand-up comedian · Joplin, MO",
     description:
-      "A home base for a working comic: bio, upcoming shows, merch, and a booking form. “Let me make you laugh. Ideally pay me for it.”",
+      "A home base for a working comic: the next show up front, a show archive, a merch shop, and a form to book him as a host or stand-up.",
     image: russellHenley,
-    alt: "Russell Henley Comedy home page: “Fantastic father, terrible comedian” with five stars, attributed to Russell’s wife",
+    alt: "Russell Henley home page: his name in tall letters and “Fantastic father, terrible comedian” from Russell’s wife, beside a portrait of him at a retro computer",
   },
   {
     slug: "skyops",
@@ -108,14 +108,14 @@ export const sites: Site[] = [
     alt: "SkyOps home page: “Control the Heavens. Control the Earth.” with a jet leaving a trail across a blue sky",
   },
   {
-    slug: "sewards-guttering",
-    name: "Seward’s Guttering",
-    domain: "sewardsguttering.com",
-    kind: "Gutter services · Four States",
+    slug: "sewards-roofing",
+    name: "Seward’s Roofing & Gutters",
+    domain: "sewardsroofing.com",
+    kind: "Roofing & gutters · Four States",
     description:
-      "Gutter cleaning, installation, repair and leaf guard, with past work, reviews and a free estimate form.",
-    image: sewardsGuttering,
-    alt: "Seward’s Guttering home page: the Seward’s Guttering logo over a leaf-filled gutter, “for all your gutter’s needs”",
+      "Roof repair, storm damage and complete reroofing, plus gutter cleaning, installation and repair, with past work, reviews and a free estimate form.",
+    image: sewardsRoofing,
+    alt: "Seward’s Roofing & Gutters home page: the company logo over a shingled roof and leaf-filled gutter, “for all your roofing and gutter needs”",
   },
   {
     slug: "hickman-lawns",
@@ -133,8 +133,8 @@ export const sites: Site[] = [
     domain: "calebroy.com",
     kind: "Personal portfolio",
     description:
-      "A polymath’s portfolio: web development, web design, Excel, voicework, graphic design and creative writing on one page, plus a shop.",
+      "A personal portfolio: web development, Excel, voicework, graphic design and creative writing on one page, plus a shop.",
     image: calebRoy,
-    alt: "calebroy.com home page: a childhood photo with pixel sunglasses beside a music player and contact links, over a starfield",
+    alt: "calebroy.com home page: “Caleb Roy.” in large type beside a tilted card with a childhood photo in pixel sunglasses and a music player",
   },
 ];

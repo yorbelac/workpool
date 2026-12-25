@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
 import { Container } from "./Section";
+import { ThemeToggle } from "./ThemeToggle";
 
 const nav = [
   { href: "/#products", label: "Products" },
@@ -13,7 +14,7 @@ const nav = [
 export function Header() {
   return (
     <header className="bg-floor text-peak">
-      <Container className="flex h-20 items-center justify-between gap-6 md:h-24">
+      <Container className="flex h-20 items-center justify-between gap-1 md:h-24 md:gap-6">
         <Link href="/" className="rounded-md">
           <Logo on="dark" className="text-xl md:text-2xl" />
         </Link>
@@ -27,9 +28,10 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <ThemeToggle />
           <Link
             href="/#contact"
-            className="ml-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-accent-deep"
+            className="ml-1 whitespace-nowrap rounded-full bg-accent px-3.5 sm:ml-2 sm:px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-accent-deep"
           >
             Work with us
           </Link>

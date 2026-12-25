@@ -13,14 +13,18 @@ export default function PrivacyPage() {
       <article className="max-w-2xl">
         <Eyebrow>Privacy</Eyebrow>
         <h1 className="mt-5 text-4xl font-semibold tracking-tight md:text-5xl">Privacy policy</h1>
-        <p className="mt-4 text-sm text-ink-muted">Last updated November 1, 2026</p>
+        <p className="mt-4 text-sm text-ink-muted">Last updated December 20, 2026</p>
 
-        <div className="mt-12 space-y-10 leading-relaxed text-ink-muted [&_h2]:mb-3 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-floor">
+        <div className="mt-12 space-y-10 leading-relaxed text-ink-muted [&_h2]:mb-3 [&_h2]:text-xl [&_h2]:font-semibold [&_h2]:tracking-tight [&_h2]:text-ink">
           <section>
             <p>
               This policy covers workpool.app, the website of {site.legalName} (&ldquo;Workpool,&rdquo;
               &ldquo;we&rdquo;). Each Workpool product, such as Chemix, Carpool, and Tabs, has its own
-              policy on its own site.
+              policy on its own site. For ripyoutube, see{" "}
+              <a href="/ripyoutube#privacy" className="text-accent-ink underline underline-offset-4">
+                its page here
+              </a>
+              .
             </p>
           </section>
 
@@ -54,7 +58,7 @@ export default function PrivacyPage() {
             <h2>Your choices</h2>
             <p>
               Email{" "}
-              <a href={`mailto:${site.email}`} className="text-accent-deep underline underline-offset-4">
+              <a href={`mailto:${site.email}`} className="text-accent-ink underline underline-offset-4">
                 {site.email}
               </a>{" "}
               and we&apos;ll tell you what we have about you or delete it.

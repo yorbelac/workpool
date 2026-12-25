@@ -25,7 +25,7 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
       </div>
 
       <div className={`flex flex-1 flex-col p-8 md:p-10 ${wide ? "lg:justify-center lg:p-14" : ""}`}>
-        <p className="text-sm font-medium text-accent-deep">{product.audience}</p>
+        <p className="text-sm font-medium text-accent-ink">{product.audience}</p>
         <h3 className="mt-3 text-3xl font-semibold tracking-tight">{product.name}</h3>
         <p className="mt-2 text-lg font-medium leading-snug">{product.tagline}</p>
         <p className="mt-4 leading-relaxed text-ink-muted">{product.description}</p>
@@ -33,7 +33,7 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
         <div className="mt-8 flex flex-wrap items-center gap-3 lg:mt-auto lg:pt-8">
           <a
             href={product.href}
-            className="inline-flex items-center gap-2 rounded-full bg-floor px-5 py-2.5 text-sm font-medium text-peak transition-colors hover:bg-accent-deep"
+            className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-page transition-colors hover:bg-accent-deep hover:text-white"
           >
             {product.cta}
             <ArrowUpRight />
@@ -41,7 +41,7 @@ export function ProductCard({ product, wide = false }: { product: Product; wide?
           {product.secondary && (
             <a
               href={product.secondary.href}
-              className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium ring-1 ring-line transition-colors hover:bg-peak"
+              className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium ring-1 ring-line transition-colors hover:bg-page"
             >
               {product.secondary.label}
               <ArrowUpRight />

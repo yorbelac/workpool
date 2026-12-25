@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 /*
  * Workpool brand tokens — see docs/STYLE.md before adding anything here.
  * Three core colors; everything else is derived from them.
@@ -17,6 +19,11 @@
   --color-accent-bright: #6f8bcf; /* accent on the dark floor */
   --color-accent-mist: #dde3f0; /* soft blue surface */
 
+  /* Themed: these flip in dark mode (below). Core colors and the floor tokens never do. */
+  --color-page: #e9e6e5; /* page background: peak, or floor in dark mode */
+  --color-ink: #131213; /* primary text on page and paper */
+  --color-accent-ink: #3c5590; /* small blue text on page and paper */
+
   /* Derived — neutrals */
   --color-paper: #f5f3f2; /* raised surface on peak (cards, inputs) */
   --color-floor-raised: #1e1d1e; /* raised surface on floor */
@@ -26,13 +33,25 @@
   --color-line-dark: #2c2a2b; /* hairlines on dark */
 }
 
+/* Dark mode. app/(site)/layout.tsx sets data-theme before first paint. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-page: #131213;
+  --color-ink: #e9e6e5;
+  --color-accent-ink: #6f8bcf;
+  --color-accent-mist: #1d2230;
+  --color-paper: #1e1d1e;
+  --color-ink-muted: #a19d9c;
+  --color-line: #3a3738;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
   }
 
   body {
-    @apply bg-peak text-floor font-sans antialiased;
+    @apply bg-page text-ink font-sans antialiased;
   }
 
   ::selection {

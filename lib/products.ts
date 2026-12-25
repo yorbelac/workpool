@@ -2,7 +2,7 @@
 // Copy is drawn from each product's own site; keep claims to what the product actually does.
 
 export type Product = {
-  slug: "chemix" | "carpool" | "tabs" | "my-merch";
+  slug: "chemix" | "carpool" | "tabs" | "my-merch" | "tzolkin" | "ripyoutube";
   name: string;
   domain: string;
   href: string;
@@ -12,6 +12,9 @@ export type Product = {
   cta: string;
   secondary?: { label: string; href: string };
 };
+
+/** The packaged extension. To release a new version, run `npm run zip` in the ripyoutube repo and update this path. */
+export const ripyoutubeDownload = "/downloads/ripyoutube-0.1.0.zip";
 
 export const products: Product[] = [
   {
@@ -62,5 +65,28 @@ export const products: Product[] = [
       "A custom apparel storefront and project designer. Upload artwork, place it on shirts, hoodies and more, choose sizes and quantities, and see tiered pricing as you go.",
     cta: "Visit my-merch.com",
     secondary: { label: "Design & Quote", href: "https://my-merch.com/custom" },
+  },
+  {
+    slug: "tzolkin",
+    name: "Tzolkin",
+    domain: "tzolkin-steel.vercel.app",
+    href: "https://tzolkin-steel.vercel.app",
+    audience: "Followers of the Maya calendar",
+    tagline: "What day is it on the Tzolkin?",
+    description:
+      "The 260-day Maya calendar as a wheel you can turn. Convert any date, read what its sign and tone mean, and sign in to keep notes on days and the birthdays of people you know.",
+    cta: "Open Tzolkin",
+  },
+  {
+    slug: "ripyoutube",
+    name: "ripyoutube",
+    domain: "workpool.app/ripyoutube",
+    href: "/ripyoutube",
+    audience: "People who keep their own copies",
+    tagline: "Save a YouTube video as video or audio.",
+    description:
+      "A free Chrome extension that makes the file on your own computer, with the artwork, lyrics, chapters and captions saved inside it when the video has them.",
+    cta: "Get ripyoutube",
+    secondary: { label: "Download .zip", href: ripyoutubeDownload },
   },
 ];

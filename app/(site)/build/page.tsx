@@ -137,7 +137,7 @@ const faqs = [
   },
   {
     q: "Can I just use one of your products?",
-    a: "Yes. Chemix, Carpool, Tabs and My-Merch are live today. If one of them already does the job, that's the cheapest custom software there is.",
+    a: "Yes. Chemix, Carpool, Tabs, My-Merch, Tzolkin and ripyoutube are live today. If one of them already does the job, that's the cheapest custom software there is.",
   },
 ];
 
@@ -285,7 +285,7 @@ export default function BuildPage() {
             ))}
           </ul>
         </Container>
-        <Wave fill="text-peak" />
+        <Wave fill="text-page" />
       </section>
 
       {/* See for yourself: products + sites */}
@@ -308,7 +308,7 @@ export default function BuildPage() {
                 </div>
                 <div className="p-7 text-center">
                   <h3 className="text-2xl font-semibold tracking-tight">{p.name}</h3>
-                  <p className="mt-1 text-sm font-medium text-accent-deep">{p.audience}</p>
+                  <p className="mt-1 text-sm font-medium text-accent-ink">{p.audience}</p>
                   <p className="mt-3 text-ink-muted">{p.tagline}</p>
                 </div>
               </a>
@@ -322,7 +322,7 @@ export default function BuildPage() {
           <div className="mt-10 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {sites.map((s) => (
               <a key={s.slug} href={`https://${s.domain}`} className="group text-center">
-                <div className="overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/10 ring-1 ring-black/10 transition-transform duration-300 group-hover:-translate-y-1">
+                <div className="overflow-hidden rounded-2xl bg-white shadow-lg shadow-black/10 ring-1 ring-black/10 dark:ring-white/10 transition-transform duration-300 group-hover:-translate-y-1">
                   <Image
                     src={s.image}
                     alt={s.alt}
@@ -348,8 +348,8 @@ export default function BuildPage() {
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
               We build software for businesses the same way we build our own products:{" "}
-              <strong className="font-semibold text-floor">small, focused</strong>, and{" "}
-              <strong className="font-semibold text-floor">shaped around the people who use it every day</strong>.
+              <strong className="font-semibold text-ink">small, focused</strong>, and{" "}
+              <strong className="font-semibold text-ink">shaped around the people who use it every day</strong>.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-ink-muted">
               Most of what&apos;s on the right, we&apos;ve already shipped for ourselves. The rest, we&apos;ll build for
@@ -368,15 +368,15 @@ export default function BuildPage() {
             <p className="mt-2 text-center text-sm text-ink-muted">What we build</p>
             <ul className="mt-8 space-y-2">
               {capabilities.map((c) => (
-                <li key={c.title} className="flex gap-4 rounded-2xl p-3 transition-colors hover:bg-peak">
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent-mist text-accent-deep">
+                <li key={c.title} className="flex gap-4 rounded-2xl p-3 transition-colors hover:bg-page">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-accent-mist text-accent-ink">
                     <Icon name={c.icon} className="size-6" />
                   </span>
                   <div>
                     <h3 className="font-semibold">
                       {c.title}
                       {"proof" in c && (
-                        <span className="ml-2 rounded-full bg-accent-mist px-2 py-0.5 align-middle text-xs font-medium text-accent-deep">
+                        <span className="ml-2 rounded-full bg-accent-mist px-2 py-0.5 align-middle text-xs font-medium text-accent-ink">
                           like {c.proof}
                         </span>
                       )}
@@ -417,7 +417,7 @@ export default function BuildPage() {
               <div
                 key={p.name}
                 className={`relative flex flex-col rounded-3xl p-8 text-center md:p-10 ${
-                  p.featured ? "bg-floor text-peak md:-my-4 md:py-14" : "bg-paper"
+                  p.featured ? "bg-floor text-peak md:-my-4 md:py-14 dark:bg-floor-raised dark:ring-2 dark:ring-accent" : "bg-paper"
                 }`}
               >
                 {p.featured && (
@@ -428,12 +428,12 @@ export default function BuildPage() {
                 )}
                 <h3 className="text-3xl font-bold tracking-tight">{p.name}</h3>
                 <p className={`mt-2 text-sm ${p.featured ? "text-peak-muted" : "text-ink-muted"}`}>{p.line}</p>
-                <ul className="mt-8 space-y-3 text-left text-sm">
+                <ul className="mt-8 space-y-3 text-left text-sm md:mb-10">
                   {p.points.map((pt) => (
                     <li key={pt} className="flex gap-3">
                       <Icon
                         name="check"
-                        className={`mt-0.5 size-4 shrink-0 ${p.featured ? "text-accent-bright" : "text-accent-deep"}`}
+                        className={`mt-0.5 size-4 shrink-0 ${p.featured ? "text-accent-bright" : "text-accent-ink"}`}
                       />
                       <span>{pt}</span>
                     </li>
@@ -444,7 +444,7 @@ export default function BuildPage() {
                   className={`mt-10 rounded-full px-6 py-3.5 font-medium transition-colors md:mt-auto ${
                     p.featured
                       ? "bg-accent text-white hover:bg-accent-deep"
-                      : "text-floor ring-1 ring-line hover:bg-peak"
+                      : "text-ink ring-1 ring-line hover:bg-page"
                   }`}
                 >
                   {p.cta}
@@ -466,7 +466,7 @@ export default function BuildPage() {
                   {f.q}
                   <span
                     aria-hidden
-                    className="grid size-8 shrink-0 place-items-center rounded-full bg-accent-mist text-accent-deep transition-transform group-open:rotate-45"
+                    className="grid size-8 shrink-0 place-items-center rounded-full bg-accent-mist text-accent-ink transition-transform group-open:rotate-45"
                   >
                     +
                   </span>
@@ -480,7 +480,7 @@ export default function BuildPage() {
 
       {/* The one accent band: big shout, then contact */}
       <section id="contact" className="scroll-mt-8 bg-accent text-white">
-        <Wave fill="text-peak" flip />
+        <Wave fill="text-page" flip />
         <Container className="pb-24 pt-12 md:pb-36 md:pt-20">
           <div className="mx-auto max-w-4xl text-center">
             <h2 className="text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl md:text-8xl">
@@ -512,7 +512,7 @@ export default function BuildPage() {
                 {site.email}
               </a>
             </div>
-            <div className="rounded-3xl bg-peak p-8 text-floor md:p-12">
+            <div className="rounded-3xl bg-page p-8 text-ink md:p-12">
               <ContactForm />
             </div>
           </div>

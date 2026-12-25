@@ -109,6 +109,8 @@ export default function Home() {
           <ProductCard product={bySlug.carpool} />
           <ProductCard product={bySlug["my-merch"]} />
           <ProductCard product={bySlug.tabs} />
+          <ProductCard product={bySlug.tzolkin} />
+          <ProductCard product={bySlug.ripyoutube} />
         </div>
       </Section>
 
@@ -140,7 +142,7 @@ export default function Home() {
                 {c.proof && (
                   <a
                     href={c.proof.href}
-                    className="mt-4 inline-block text-sm font-medium text-accent-deep underline-offset-4 hover:underline"
+                    className="mt-4 inline-block text-sm font-medium text-accent-ink underline-offset-4 hover:underline"
                   >
                     See it in {c.proof.name} →
                   </a>
@@ -153,7 +155,7 @@ export default function Home() {
         <ol className="mt-24 grid gap-6 md:grid-cols-3">
           {steps.map((step, i) => (
             <li key={step.title} className="rounded-3xl bg-paper p-8 md:p-10">
-              <span className="text-sm font-medium tabular-nums text-accent-deep">0{i + 1}</span>
+              <span className="text-sm font-medium tabular-nums text-accent-ink">0{i + 1}</span>
               <h3 className="mt-4 text-xl font-semibold tracking-tight">{step.title}</h3>
               <p className="mt-3 leading-relaxed text-ink-muted">{step.body}</p>
             </li>
@@ -215,7 +217,7 @@ export default function Home() {
               {site.email}
             </a>
           </div>
-          <div className="rounded-3xl bg-peak p-8 text-floor md:p-12">
+          <div className="rounded-3xl bg-page p-8 text-ink md:p-12">
             <ContactForm />
           </div>
         </div>

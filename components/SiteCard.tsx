@@ -17,8 +17,8 @@ export function SiteCard({ site }: { site: Site }) {
       className="group flex flex-col overflow-hidden rounded-3xl bg-paper transition-shadow hover:shadow-lg hover:shadow-black/5"
     >
       <div className="bg-accent-mist p-5 md:p-6">
-        <div className="overflow-hidden rounded-xl bg-white shadow-xl shadow-black/15 ring-1 ring-black/10">
-          <div className="flex h-7 items-center justify-center bg-peak px-3">
+        <div className="overflow-hidden rounded-xl bg-white shadow-xl shadow-black/15 ring-1 ring-black/10 dark:ring-white/10">
+          <div className="flex h-7 items-center justify-center bg-page px-3">
             <span className="truncate rounded-full bg-paper px-3 text-[11px] leading-5 text-ink-muted">
               {site.domain}
             </span>
@@ -33,10 +33,10 @@ export function SiteCard({ site }: { site: Site }) {
       </div>
 
       <div className="flex flex-1 flex-col p-7">
-        <p className="text-sm font-medium text-accent-deep">{site.kind}</p>
+        <p className="text-sm font-medium text-accent-ink">{site.kind}</p>
         <h3 className="mt-2 text-xl font-semibold tracking-tight">{site.name}</h3>
         <p className="mt-3 leading-relaxed text-ink-muted">{site.description}</p>
-        <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-medium text-accent-deep group-hover:underline group-hover:underline-offset-4">
+        <span className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-medium text-accent-ink group-hover:underline group-hover:underline-offset-4">
           {site.domain}
           <ArrowUpRight />
         </span>
