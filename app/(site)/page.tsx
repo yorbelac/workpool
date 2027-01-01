@@ -11,7 +11,6 @@ const capabilities = [
   {
     title: "Point of sale & back office",
     body: "Tabs, menus, timeclocks, and the daily numbers, shaped around how your counter actually runs.",
-    proof: { name: "Tabs", href: "#tabs" },
   },
   {
     title: "Field & crew tools",
@@ -108,7 +107,7 @@ export default function Home() {
           <ProductCard product={bySlug.chemix} />
           <ProductCard product={bySlug.carpool} />
           <ProductCard product={bySlug["my-merch"]} />
-          <ProductCard product={bySlug.tabs} />
+          <ProductCard product={bySlug.shifts} />
           <ProductCard product={bySlug.tzolkin} />
           <ProductCard product={bySlug.ripyoutube} />
         </div>

@@ -13,6 +13,7 @@ import russellHenley from "@/public/sites/russell-henley.jpg";
 import skyops from "@/public/sites/skyops.jpg";
 import sewardsRoofing from "@/public/sites/sewards-roofing.jpg";
 import hickmanLawns from "@/public/sites/hickman-lawns.jpg";
+import zanobia from "@/public/sites/zanobia.jpg";
 import calebRoy from "@/public/sites/caleb-roy.jpg";
 
 export type Site = {
@@ -126,6 +127,16 @@ export const sites: Site[] = [
       "Lawn care, landscape installs, irrigation and snow removal for Webb City, Oronogo, Carthage, Carl Junction and Joplin, with a quote form.",
     image: hickmanLawns,
     alt: "Hickman Lawn & Landscape home page: the company name over a freshly edged lawn and landscape bed",
+  },
+  {
+    slug: "zanobia",
+    name: "Zanobia Halal Meats & Grocery",
+    domain: "zanobiahalalmeats.com",
+    kind: "Halal market · Joplin, MO",
+    description:
+      "A neighborhood market for halal meats, spices and groceries from the Middle East and South Asia, with a look at what’s in store, a photo gallery and directions.",
+    image: zanobia,
+    alt: "Zanobia home page: “Fresh halal meats. Flavors of home.” beside lamb chops on a wooden board, with Explore Products and Get Directions buttons",
   },
   {
     slug: "caleb-roy",

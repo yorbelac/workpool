@@ -22,7 +22,7 @@ const values = [
   {
     icon: "box",
     title: "We run our own",
-    body: "Chemix, Carpool, Tabs and My-Merch are ours. We build for you the way we build for us.",
+    body: "Chemix, Carpool, My-Merch and Workpool Shifts are ours. We build for you the way we build for us.",
   },
   {
     icon: "wrench",
@@ -46,7 +46,6 @@ const capabilities = [
     icon: "register",
     title: "Point of sale & back office",
     body: "Tabs, menus, timeclocks and the daily numbers, shaped around your counter.",
-    proof: "Tabs",
   },
   {
     icon: "truck",
@@ -116,7 +115,7 @@ const paths = [
   {
     name: "Our products",
     line: "Maybe it's already built.",
-    points: ["Chemix for lawn & turf crews", "Carpool for used car shoppers", "Tabs for bars & venues"],
+    points: ["Chemix for lawn & turf crews", "Carpool for used car shoppers", "Workpool Shifts for shift scheduling"],
     cta: "Show me the shelf.",
     href: "#see",
   },
@@ -137,7 +136,7 @@ const faqs = [
   },
   {
     q: "Can I just use one of your products?",
-    a: "Yes. Chemix, Carpool, Tabs, My-Merch, Tzolkin and ripyoutube are live today. If one of them already does the job, that's the cheapest custom software there is.",
+    a: "Yes. Chemix, Carpool, My-Merch, Tzolkin, ripyoutube and Workpool Shifts are live today. If one of them already does the job, that's the cheapest custom software there is.",
   },
 ];
 

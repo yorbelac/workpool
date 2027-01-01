@@ -19,7 +19,7 @@ export default function PrivacyPage() {
           <section>
             <p>
               This policy covers workpool.app, the website of {site.legalName} (&ldquo;Workpool,&rdquo;
-              &ldquo;we&rdquo;). Each Workpool product, such as Chemix, Carpool, and Tabs, has its own
+              &ldquo;we&rdquo;). Each Workpool product, such as Chemix and Carpool, has its own
               policy on its own site. For ripyoutube, see{" "}
               <a href="/ripyoutube#privacy" className="text-accent-ink underline underline-offset-4">
                 its page here

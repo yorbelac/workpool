@@ -2,7 +2,7 @@
 // Copy is drawn from each product's own site; keep claims to what the product actually does.
 
 export type Product = {
-  slug: "chemix" | "carpool" | "tabs" | "my-merch" | "tzolkin" | "ripyoutube";
+  slug: "chemix" | "carpool" | "shifts" | "my-merch" | "tzolkin" | "ripyoutube";
   name: string;
   domain: string;
   href: string;
@@ -14,7 +14,7 @@ export type Product = {
 };
 
 /** The packaged extension. To release a new version, run `npm run zip` in the ripyoutube repo and update this path. */
-export const ripyoutubeDownload = "/downloads/ripyoutube-0.1.0.zip";
+export const ripyoutubeDownload = "/downloads/ripyoutube-0.3.0.zip";
 
 export const products: Product[] = [
   {
@@ -44,15 +44,15 @@ export const products: Product[] = [
     },
   },
   {
-    slug: "tabs",
-    name: "Tabs",
-    domain: "Tabs",
-    href: "https://mern-wine-kappa.vercel.app/login",
-    audience: "Bars & venues",
-    tagline: "Tabs, menu, and the night's numbers in one place.",
+    slug: "shifts",
+    name: "Workpool Shifts",
+    domain: "shifts.workpool.app",
+    href: "https://shifts.workpool.app",
+    audience: "Businesses with shifts to fill",
+    tagline: "Post the shifts. Let people claim them.",
     description:
-      "Point of sale and back office for bars and venues. Open and close tabs, manage the menu, clock staff in, and see each day's sales broken down by cash, credit, tips, and tax.",
-    cta: "Sign in to Tabs",
+      "Shift scheduling where workers pick their own shifts. Post a regular week in one step, choose who can take each shift, and see what still needs filling. Clock-ins, approved hours and callouts stay tied to the schedule.",
+    cta: "Visit Workpool Shifts",
   },
   {
     slug: "my-merch",
@@ -83,9 +83,9 @@ export const products: Product[] = [
     domain: "workpool.app/ripyoutube",
     href: "/ripyoutube",
     audience: "People who keep their own copies",
-    tagline: "Save a YouTube video as video or audio.",
+    tagline: "Save a YouTube or Reddit video as video or audio.",
     description:
-      "A free Chrome extension that makes the file on your own computer, with the artwork, lyrics, chapters and captions saved inside it when the video has them.",
+      "A free Chrome extension that makes the file on your own computer, with the details saved inside it. YouTube videos keep their artwork, lyrics, chapters and captions when they have them.",
     cta: "Get ripyoutube",
     secondary: { label: "Download .zip", href: ripyoutubeDownload },
   },

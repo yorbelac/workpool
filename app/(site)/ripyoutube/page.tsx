@@ -5,7 +5,7 @@ import { ripyoutubeDownload } from "@/lib/products";
 
 export const metadata: Metadata = {
   title: "ripyoutube",
-  description: "A free Chrome extension that saves YouTube videos as video or audio, made on your own computer.",
+  description: "A free Chrome extension that saves YouTube and Reddit videos as video or audio, made on your own computer.",
 };
 
 const code = "rounded-md bg-accent-mist px-1.5 py-0.5 text-[0.95em] font-medium text-ink";
@@ -30,26 +30,26 @@ const steps = [
   },
   {
     title: "Save a video",
-    body: "Play a YouTube video. When the toolbar icon turns teal, click it, pick a format, and click Download.",
+    body: "Play a YouTube video, or open a Reddit post with a video. When the toolbar icon turns teal, click it, pick a format, and click Download.",
   },
 ];
 
 const details = [
   {
     title: "Formats",
-    body: "Video saves as MP4 or WebM, at the resolutions YouTube offers. Audio saves as MP3, M4A or Opus.",
+    body: "Video saves as MP4 or WebM, at the resolutions YouTube offers. Audio saves as MP3, M4A or Opus. Reddit videos save as MP4, MP3 or M4A.",
   },
   {
     title: "What’s in the file",
-    body: "Title, artist, artwork, description, chapters, captions and timed lyrics, whenever they’re available for that video.",
+    body: "Title, artist, artwork, description, chapters, captions and timed lyrics, whenever they’re available for that video. Reddit videos carry the post’s title, poster, subreddit, text, date and link.",
   },
   {
     title: "What it can’t save",
-    body: "Live streams, copy-protected videos, and anything played on music.youtube.com. For songs, it offers to open the same track on youtube.com.",
+    body: "Live streams, copy-protected videos, and anything played on music.youtube.com. For songs, it offers to open the same track on youtube.com. On Reddit, it saves videos uploaded to Reddit itself, but not videos in comments.",
   },
   {
     title: "Updates",
-    body: "Extensions installed this way don’t update themselves. If YouTube changes something and downloads stop working, check here for a newer version.",
+    body: "Extensions installed this way don’t update themselves. If YouTube or Reddit changes something and downloads stop working, check here for a newer version.",
   },
 ];
 
@@ -61,8 +61,8 @@ export default function RipyoutubePage() {
           <Eyebrow>Free Chrome extension</Eyebrow>
           <h1 className="mt-5 text-5xl font-semibold leading-[1.05] tracking-tight md:text-6xl">ripyoutube</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-muted">
-            Save a YouTube video as video or audio. The file is made on your own computer, with the artwork, lyrics,
-            chapters and captions saved inside it when the video has them.
+            Save a YouTube or Reddit video as video or audio. The file is made on your own computer, with the details
+            saved inside it. YouTube videos keep their artwork, lyrics, chapters and captions when they have them.
           </p>
           <a
             href={ripyoutubeDownload}
@@ -71,7 +71,7 @@ export default function RipyoutubePage() {
           >
             Download for Chrome
           </a>
-          <p className="mt-4 text-sm text-ink-muted">Version 0.1.0 · .zip, 380 KB · Needs Chrome 120 or newer on a computer</p>
+          <p className="mt-4 text-sm text-ink-muted">Version 0.3.0 · .zip, 393 KB · Needs Chrome 120 or newer on a computer</p>
         </div>
         <div className="flex items-center justify-center rounded-3xl bg-accent-mist px-6 py-12 md:px-10">
           <ProductArt slug="ripyoutube" />
@@ -114,9 +114,9 @@ export default function RipyoutubePage() {
           <div>
             <h3 className="text-xl font-semibold tracking-tight">Your responsibility</h3>
             <p className="mt-3 leading-relaxed text-ink-muted">
-              Downloading is against YouTube&apos;s terms of service, and copyright still applies to what you save.
-              Stick to videos you own or have permission to keep. ripyoutube isn&apos;t affiliated with YouTube or
-              Google.
+              Downloading is against YouTube&apos;s terms of service, Reddit&apos;s terms restrict it too, and copyright still applies to what you save.
+              Stick to videos you own or have permission to keep. ripyoutube isn&apos;t affiliated with YouTube,
+              Google or Reddit.
             </p>
           </div>
         </div>
